@@ -1,4 +1,4 @@
 - Place this plugin in your `mods` folder.
-- Install a supported protection plugin([GriefPrevention](https://ore.spongepowered.org/blood/GriefPrevention) or [RedProtect](https://ore.spongepowered.org/FabioZumbi12/RedProtect).
+- Install a supported protection plugin([GriefPrevention](https://ore.spongepowered.org/blood/GriefPrevention) or [RedProtect](https://ore.spongepowered.org/FabioZumbi12/RedProtect). You have to use [this version of GP](https://github.com/MinecraftPortCentral/GriefPrevention/issues/364#issuecomment-292752092) until a new one is released. 
 - Install a permission plugin.
 - Optionally change the [config](https://github.com/randombyte-developer/claim-blocks/wiki/Common-workflow#config) of this plugin to make it fit your server.
