@@ -1,7 +1,7 @@
-[Home](https://github.com/randombyte-developer/claim-blocks/wiki)
+[**Home**](https://github.com/randombyte-developer/claim-blocks/wiki)
 
-[Installation](https://github.com/randombyte-developer/claim-blocks/wiki/Installation)
+[**Installation**](https://github.com/randombyte-developer/claim-blocks/wiki/Installation)
 
-[Permissions](https://github.com/randombyte-developer/claim-blocks/wiki/Permissions)
+[**Permissions**](https://github.com/randombyte-developer/claim-blocks/wiki/Permissions)
 
-[Common workflow](https://github.com/randombyte-developer/claim-blocks/wiki/Common-workflow)
+[**Common workflow**](https://github.com/randombyte-developer/claim-blocks/wiki/Common-workflow)
