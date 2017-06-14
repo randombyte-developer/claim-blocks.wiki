@@ -1,0 +1,4 @@
+- Place this plugin in your `mods` folder.
+- Install a supported protection plugin([GriefPrevention](https://ore.spongepowered.org/blood/GriefPrevention) or [RedProtect](https://ore.spongepowered.org/FabioZumbi12/RedProtect).
+- Install a permission plugin.
+- Optionally change the [config]() of this plugin to make it fit your server.
