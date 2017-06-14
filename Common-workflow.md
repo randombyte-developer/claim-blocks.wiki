@@ -11,3 +11,8 @@ The config is mostly self-explaining. Some explanations:
 - `ranges` are the different types of claim blocks, you add some by copying existing ones and modifying them.
   - `block`: the block type the claim block is
   - `shifting`, as the docs say: `Shifts the created claim instead of centering it around the claimblock`. *Be careful not to shift the claim that far away that the claim block is outside the claim!*
+
+### Usage
+- Place a claim-block -> claim created! That was easy.
+- Place a beacon block -> drops after some time because there is no base/pyramid underneath
+- Place a beacon block on a pyramid
