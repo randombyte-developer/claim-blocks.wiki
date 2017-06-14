@@ -15,4 +15,5 @@ The config is mostly self-explaining. Some explanations:
 ### Usage
 - Place a claim-block -> claim created! That was easy.
 - Place a beacon block -> drops after some time because there is no base/pyramid underneath
-- Place a beacon block on a pyramid
+- Place a beacon block on a pyramid of beacon base blocks -> after some time the claim is created
+- Remove/Add a beacon base block, essentially changing the beacon level -> after some time the beacon drops, re-place it to re-register it, this has to be done when the beacon level changes
